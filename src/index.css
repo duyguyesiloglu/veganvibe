@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'LisuBosa';
+  src: url('/fonts/Lisu_Bosa/LisuBosa-Regular.ttf') format('truetype');
+}
+
+.font-lisu {
+  font-family: 'LisuBosa', serif;
+}
