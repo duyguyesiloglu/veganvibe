@@ -1,16 +1,33 @@
-# React + Vite
+# 🌿 VeganVibe | Sürdürülebilir Mutfak, Samimi Hikaye
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+VeganVibe, bitki bazlı mutfağın estetik ve lezzetle buluştuğu minimalist bir blog deneyimidir. Bu proje, hem bir öğretmen titizliğiyle hazırlanmış içerikleri hem de bir tasarımcı gözüyle kurgulanmış modern bir arayüzü bir araya getiriyor.
 
-Currently, two official plugins are available:
+> **Durum:** 🚀 Work in Progress (Geliştirilmeye devam ediyor)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Özellikler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **Minimalist Tasarım:** Sade, göz yormayan ve içerik odaklı arayüz.
+* **Dinamik İçerik:** Supabase entegrasyonu ile gerçek zamanlı veri yönetimi.
+* **Responsive:** Mobil ve masaüstü cihazlarla tam uyumlu (Tailwind CSS).
+* **Modern Teknoloji:** React.js ve React Router ile hızlı sayfa geçişleri.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Kullanılan Teknolojiler
+
+* **Frontend:** React.js, Tailwind CSS.
+* **Backend & Database:** Supabase.
+* **İkon Seti:** Lucide React.
+* **Tasarım:** Figma.
+
+---
+
+## 🚀 Başlangıç
+
+Projeyi yerel bilgisayarınızda çalıştırmak için:
+
+1. Depoyu klonlayın:
+   ```bash
+   git clone [https://github.com/duyguyesiloglu/veganvibe.git](https://github.com/duyguyesiloglu/veganvibe.git)
